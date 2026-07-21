@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!--
+      Safe zone for Adaptive Icons is a 72dp circle in the center.
+      The viewport is 108x108. The center is 54, 54.
+      Anything outside the 18 to 90 range (center +/- 36) might be clipped.
+    -->
+
+    <!-- White head circle (Scaled and shifted down to fit safe zone) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,34m-10,0a10,10 0,1 1,20 0a10,10 0,1 1,-20 0" />
+
+    <!-- Blue Triangle (Left) (Scaled down) -->
+    <path
+        android:fillColor="#007AFF"
+        android:strokeColor="#007AFF"
+        android:strokeWidth="2.8"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M31,48 L52,48 L52,71 Z" />
+
+    <!-- Gold Triangle (Right) (Scaled down) -->
+    <path
+        android:fillColor="#E6C763"
+        android:strokeColor="#E6C763"
+        android:strokeWidth="2.8"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M56,48 L77,48 L56,83 Z" />
+
+</vector>

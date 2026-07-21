@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Network -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <!-- Camera + receipts -->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <!-- Voice / SpeechRecognizer -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!-- Notifications (Android 13+) -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <!--
+      Auto Detect Transactions — receives NEW incoming SMS only.
+      READ_SMS is deliberately NOT requested; we never query content://sms/inbox.
+      RECEIVE_SMS is required solely for the real-time BroadcastReceiver.
+
+      Google Play note: submit the "Permissions Declaration" form for RECEIVE_SMS
+      and explain the use case (automatic bank/UPI transaction detection for an
+      expense tracker). Many Indian fintech apps are approved under this
+      declaration. The feature is opt-in and shown only after the user explicitly
+      enables it in Settings.
+
+      Photo picker uses scoped storage on modern Android — no READ_EXTERNAL_STORAGE.
+    -->
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+
+    <!-- Not an advertising app — explicitly drop the Ad ID permission that
+         Firebase/Play Services may merge in, so the Data Safety form stays simple. -->
+    <uses-permission android:name="com.google.android.gms.permission.AD_ID" tools:node="remove" />
+
+    <queries>
+        <intent>
+            <action android:name="android.speech.RecognitionService" />
+        </intent>
+    </queries>
+
+    <application
+        android:name=".SaviourApplication"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="false"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.Saviour"
+        tools:targetApi="35">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop"
+            android:screenOrientation="portrait"
+            android:windowSoftInputMode="adjustResize"
+            android:theme="@style/Theme.Saviour"
+            tools:ignore="LockedOrientationActivity">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!--
+          Auto Detect Transactions — receives NEW incoming SMS in real-time.
+          android:exported="false" prevents other apps from triggering this receiver.
+          The system SMS broadcast still works because the system process is trusted.
+        -->
+        <receiver
+            android:name=".data.services.SMSReceiver"
+            android:exported="true"
+            android:permission="android.permission.BROADCAST_SMS">
+            <intent-filter android:priority="999">
+                <action android:name="android.provider.Telephony.SMS_RECEIVED" />
+            </intent-filter>
+        </receiver>
+
+        <!-- Silently saves a suggested expense when user taps "Add" in the notification -->
+        <receiver
+            android:name=".data.sms.SilentAddReceiver"
+            android:exported="false" />
+
+        <!-- Logs a bill payment and dismisses the bill-due notification -->
+        <receiver
+            android:name=".data.sms.MarkBillPaidReceiver"
+            android:exported="false" />
+
+        <!-- Firebase Cloud Messaging -->
+        <service
+            android:name=".data.services.SaviourMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <!-- ML Kit (unbundled): have Google Play Services fetch the OCR model
+             at install time, so the first receipt scan doesn't have to wait
+             for / fail on a model download. -->
+        <meta-data
+            android:name="com.google.mlkit.vision.DEPENDENCIES"
+            android:value="ocr" />
+    </application>
+</manifest>

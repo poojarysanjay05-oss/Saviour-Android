@@ -1,0 +1,26 @@
+*.iml
+.gradle/
+.gradle
+/local.properties
+/.idea
+.idea/
+.DS_Store
+build/
+/build
+/captures
+captures/
+.externalNativeBuild/
+.cxx/
+.externalNativeBuild
+.cxx
+local.properties
+.kotlin/
+
+# Secrets — never commit
+app/google-services.json
+app/src/main/java/com/saviour/app/Secrets.kt
+
+# Release signing — never commit
+keystore.properties
+*.jks
+*.keystore

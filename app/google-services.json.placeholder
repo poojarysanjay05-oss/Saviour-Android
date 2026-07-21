@@ -1,0 +1,11 @@
+{
+  "_comment": "Replace this file with the real google-services.json from Firebase Console.",
+  "_instructions": [
+    "1. Open https://console.firebase.google.com/project/saviour-494420",
+    "2. Project settings → Your apps → Add app → Android",
+    "3. Package name: com.saviour.app (matches applicationId in app/build.gradle.kts)",
+    "4. Download google-services.json",
+    "5. Place it at app/google-services.json (this folder)",
+    "6. Add SHA-1/SHA-256 of your debug + release signing keys for Google Sign-In to work"
+  ]
+}

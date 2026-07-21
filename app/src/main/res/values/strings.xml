@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Saviour</string>
+    <string name="tab_chat">Chat</string>
+    <string name="tab_add">Add</string>
+    <string name="tab_analytics">Analytics</string>
+    <string name="tab_profile">Profile</string>
+
+    <string name="onboarding_p1_title">Track expenses as naturally as you spend</string>
+    <string name="onboarding_p1_subtitle">Just type things like \"chai 20\" or \"zomato 450\" and Saviour logs it instantly.</string>
+    <string name="onboarding_p2_title">Know where your money leaks</string>
+    <string name="onboarding_p2_subtitle">Saviour finds saving opportunities and helps you spend smarter every month.</string>
+    <string name="onboarding_p3_title">Stay in control, securely</string>
+    <string name="onboarding_p3_subtitle">Set category budgets, get daily summaries, and keep your expenses safely synced.</string>
+    <string name="onboarding_p3_note">Private by design. No bank access required.</string>
+
+    <string name="continue_with_google">Continue with Google</string>
+    <string name="next">Next</string>
+    <string name="get_started">Get started</string>
+
+    <string name="login_tagline">Smart expense tracking, powered by AI</string>
+    <string name="login_footer">Your expenses sync securely to your Google account.</string>
+
+    <string name="chat_disclaimer">Saviour can make mistakes. Double-check important amounts.</string>
+    <string name="chat_placeholder">Type an expense or question…</string>
+    <string name="send">Send</string>
+
+    <string name="permission_camera_rationale">Saviour uses the camera to scan receipts and log expenses automatically.</string>
+    <string name="permission_mic_rationale">Saviour needs the microphone to log expenses by voice.</string>
+    <string name="permission_notifications_rationale">Saviour sends a daily summary of your spending so you can stay on budget.</string>
+</resources>

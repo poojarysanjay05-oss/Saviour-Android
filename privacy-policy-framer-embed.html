@@ -1,0 +1,180 @@
+<!--
+  SAVIOUR PRIVACY POLICY — Framer embed snippet
+  ============================================
+  How to use in Framer:
+    1. Create a new page (e.g. a "/privacy" route).
+    2. Insert an "Embed" component (Insert panel → Embed → HTML).
+    3. Paste EVERYTHING below this comment into the embed's HTML field.
+    4. Set the embed width to "Fill" / 100%.
+    5. Publish. Use that page's URL in Play Console.
+
+  All CSS is scoped under .sv-privacy so it won't affect the rest of your site.
+-->
+<div class="sv-privacy">
+  <style>
+    .sv-privacy {
+      --sv-bg: #0D0D0F;
+      --sv-panel: #1F1F21;
+      --sv-stroke: #2E2E33;
+      --sv-text: #FAFAFA;
+      --sv-text2: #C7C7C7;
+      --sv-muted: #8C8C8C;
+      --sv-accent: #E6C763;
+      background: var(--sv-bg);
+      color: var(--sv-text2);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.6;
+      padding: 40px 20px 80px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .sv-privacy * { box-sizing: border-box; }
+    .sv-privacy .sv-wrap { max-width: 720px; margin: 0 auto; }
+    .sv-privacy .sv-card {
+      background: var(--sv-panel);
+      border: 1px solid var(--sv-stroke);
+      border-radius: 16px;
+      padding: 24px;
+      margin-bottom: 16px;
+    }
+    .sv-privacy h1 { color: var(--sv-text); font-size: 26px; margin: 0 0 4px; }
+    .sv-privacy h2 { color: var(--sv-text); font-size: 18px; margin: 0 0 12px; }
+    .sv-privacy .sv-updated { color: var(--sv-muted); font-size: 13px; font-weight: 600; }
+    .sv-privacy .sv-intro { margin-top: 12px; }
+    .sv-privacy ul { margin: 0; padding-left: 20px; }
+    .sv-privacy li { margin-bottom: 8px; }
+    .sv-privacy li::marker { color: var(--sv-accent); }
+    .sv-privacy a { color: var(--sv-accent); }
+    .sv-privacy .sv-footer { color: var(--sv-muted); font-size: 12px; text-align: center; margin-top: 24px; }
+  </style>
+
+  <div class="sv-wrap">
+
+    <div class="sv-card">
+      <h1>Saviour Privacy Policy</h1>
+      <div class="sv-updated">Last updated: June 11, 2026</div>
+      <p class="sv-intro">This policy explains what information Saviour collects, how it is
+        used, and the choices you have. It applies to the Saviour mobile app on Android and iOS.</p>
+    </div>
+
+    <div class="sv-card">
+      <h2>Information We Collect</h2>
+      <ul>
+        <li>Account information such as your name, email address, and profile photo when you sign in with Google.</li>
+        <li>Expense, income, budget, category, receipt, and chat information that you add to Saviour.</li>
+        <li>Receipt images or text extracted from receipts when you choose to scan or import a receipt.</li>
+        <li>Voice input when you choose to use speech features.</li>
+        <li>Device, diagnostic, crash, and performance information used to keep the app reliable.</li>
+      </ul>
+    </div>
+
+    <div class="sv-card">
+      <h2>How We Use Information</h2>
+      <ul>
+        <li>To save, sync, and display your expenses, budgets, categories, insights, and account history.</li>
+        <li>To provide AI-powered financial assistance, parsing, receipt review, and spending suggestions.</li>
+        <li>To authenticate your account, keep your data associated with your user profile, and protect access to your information.</li>
+        <li>To diagnose crashes, fix bugs, improve reliability, and understand whether core features are working as expected.</li>
+      </ul>
+    </div>
+
+    <div class="sv-card">
+      <h2>AI Features</h2>
+      <ul>
+        <li>Saviour may send the expense text, receipt text, chat prompt, or related financial context you provide to an AI service so it can answer your request or classify an expense.</li>
+        <li>Do not enter highly sensitive information, such as full card numbers, passwords, government identity numbers, or banking credentials into chat or receipt fields.</li>
+      </ul>
+    </div>
+
+    <div class="sv-card">
+      <h2>Firebase and Google Services</h2>
+      <ul>
+        <li>Saviour uses Firebase services such as Authentication, Cloud Firestore, Remote Config, Cloud Messaging, and Crashlytics.</li>
+        <li>Google Sign-In is used for account access. Firebase stores account-linked app data and helps deliver configuration such as the AI service key without hardcoding it in the app.</li>
+        <li>These services may process data according to Google's own terms and privacy practices.</li>
+      </ul>
+    </div>
+
+    <div class="sv-card">
+      <h2>Subscriptions &amp; Billing</h2>
+      <ul>
+        <li>Saviour Plus is an optional paid subscription available on a monthly (₹79/month) or annual (₹599/year) basis.</li>
+        <li>All payments are processed by Google Play. Saviour does not collect, store, or have access to your payment card details.</li>
+        <li>Subscriptions include a 14-day free trial for new subscribers. After the trial period, your subscription will automatically renew at the selected plan price unless cancelled.</li>
+        <li>Subscriptions auto-renew unless cancelled at least 24 hours before the end of the current billing period.</li>
+        <li>You can manage or cancel your subscription at any time through your Google Play account settings.</li>
+        <li>Saviour stores your subscription status (active or inactive) to determine which features are available to you.</li>
+      </ul>
+    </div>
+
+    <div class="sv-card">
+      <h2>Permissions</h2>
+      <ul>
+        <li>Camera and photo access are used only when you choose to scan or import a receipt.</li>
+        <li>Microphone and speech recognition access are used only when you choose to speak an expense or prompt.</li>
+        <li>Notification permission is used only if you enable reminders or spending recap notifications.</li>
+        <li><strong>SMS (Receive SMS) permission</strong> is used only if you enable Smart Expense Detection in Settings. When enabled, Saviour listens for new incoming transaction messages from banks and payment apps in real time to suggest expenses. Saviour does <strong>not</strong> request permission to read your SMS inbox — only new, incoming messages are processed, and only while the feature is active. All message parsing happens entirely on-device; the content of your SMS messages is never uploaded, stored on our servers, or shared with any third party. OTPs, promotional messages, and personal conversations are automatically ignored and never recorded.</li>
+      </ul>
+    </div>
+
+    <div class="sv-card">
+      <h2>Data Sharing</h2>
+      <ul>
+        <li>We do not sell your personal information.</li>
+        <li>We share information only with service providers needed to operate the app, such as Firebase, Google Sign-In, cloud storage, crash reporting, and AI processing providers.</li>
+        <li>We may disclose information if required by law, to protect users, or to protect the app from abuse or security threats.</li>
+      </ul>
+    </div>
+
+    <div class="sv-card">
+      <h2>Data Retention and Deletion</h2>
+      <ul>
+        <li>Your app data is kept while your account is active or while needed to provide the service.</li>
+        <li>You can delete expenses or clear app data from inside Saviour where those controls are available.</li>
+        <li>You can permanently delete your account and all associated data — see "Account &amp; Data Deletion" below.</li>
+      </ul>
+    </div>
+
+    <div class="sv-card" id="delete">
+      <h2>Account &amp; Data Deletion</h2>
+      <ul>
+        <li><strong>In the app:</strong> open <em>Profile &rarr; Delete Account</em>. Confirming permanently removes your account and all of your expenses, budgets, categories, and chat history from our servers.</li>
+        <li><strong>By request:</strong> if you cannot access the app, email <a href="mailto:feedbacksaviourapp@gmail.com">feedbacksaviourapp@gmail.com</a> from your account email address with the subject "Delete my account". We will delete your account and associated data within 30 days.</li>
+        <li>Crash and diagnostic logs that contain no personal identifiers may be retained briefly for reliability purposes.</li>
+      </ul>
+    </div>
+
+    <div class="sv-card">
+      <h2>Security</h2>
+      <ul>
+        <li>We use Firebase security features and account-based access controls to help protect your information.</li>
+        <li>No system is perfectly secure, so you should avoid adding unnecessary sensitive information to the app.</li>
+      </ul>
+    </div>
+
+    <div class="sv-card">
+      <h2>Children</h2>
+      <ul>
+        <li>Saviour is not intended for children under 13, and we do not knowingly collect personal information from children under 13.</li>
+      </ul>
+    </div>
+
+    <div class="sv-card">
+      <h2>Changes</h2>
+      <ul>
+        <li>We may update this Privacy Policy when the app, service providers, or legal requirements change.</li>
+        <li>The latest version will always be available in the app and at this page.</li>
+      </ul>
+    </div>
+
+    <div class="sv-card">
+      <h2>Contact</h2>
+      <ul>
+        <li>For privacy questions or deletion requests, contact <a href="mailto:feedbacksaviourapp@gmail.com">feedbacksaviourapp@gmail.com</a>.</li>
+      </ul>
+    </div>
+
+    <div class="sv-footer">&copy; 2026 Saviour. All rights reserved.</div>
+
+  </div>
+</div>

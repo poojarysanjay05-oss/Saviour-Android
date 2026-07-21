@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+
+    <!-- White head circle (Centered at 60, 36) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,36m-12,0a12,12 0,1 1,24 0a12,12 0,1 1,-24 0" />
+
+    <!-- Blue Triangle (Left) -->
+    <path
+        android:fillColor="#007AFF"
+        android:strokeColor="#007AFF"
+        android:strokeWidth="3.2"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M32,54 L58,54 L58,80 Z" />
+
+    <!-- Gold Triangle (Right) -->
+    <path
+        android:fillColor="#E6C763"
+        android:strokeColor="#E6C763"
+        android:strokeWidth="3.2"
+        android:strokeLineJoin="round"
+        android:strokeLineCap="round"
+        android:pathData="M62,54 L88,54 L62,96 Z" />
+
+</vector>
